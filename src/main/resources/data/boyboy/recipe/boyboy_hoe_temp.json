@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": {
+    "item": "boyboy:boyboyium_smithing_template"
+  },
+  "base": {
+    "item": "minecraft:netherite_hoe"
+  },
+  "addition": {
+    "item": "boyboy:boyboyium_ingot"
+  },
+  "result": {
+    "id": "boyboy:boyboyium_hoe"
+  }
+}

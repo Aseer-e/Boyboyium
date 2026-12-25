@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:block",
+  "random_sequence": "boyboy:blocks/boyboyium_block",
+  "pools": [
+    {
+      "rolls": 1.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "boyboy:boyboyium_block"
+        }
+      ]
+    }
+  ]
+}

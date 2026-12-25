@@ -1,0 +1,29 @@
+{
+  "_fv": 85,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Smithing",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "smithingInputStack": {
+      "value": "Items.NETHERITE_BOOTS"
+    },
+    "smithingInputAdditionStack": {
+      "value": "CUSTOM:BoyboyiumIngot"
+    },
+    "smithingInputTemplateStack": {
+      "value": "CUSTOM:BoyboyiumSmithingTemplate"
+    },
+    "smithingReturnStack": {
+      "value": "CUSTOM:BoyboyiumArmor.boots"
+    },
+    "name": "boyboy_boot_temp",
+    "namespace": "mod"
+  }
+}

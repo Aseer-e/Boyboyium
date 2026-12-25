@@ -1,0 +1,7 @@
+/fill ~-15 ~-15 ~-15 ~15 ~15 ~15 air replace minecraft:stone
+/effect give @s minecraft:night_vision infinite 5 true
+/fill ~-15 ~-15 ~-15 ~15 ~15 ~15 air replace minecraft:stone
+/tp ~ 10 ~
+/fill ~-15 ~-15 ~-15 ~15 ~15 ~15 air replace minecraft:deepslate
+/fill ~-15 ~-15 ~-15 ~15 ~15 ~15 air replace minecraft:stone
+/fill ~-15 ~-15 ~-15 ~15 ~15 ~15 air replace minecraft:deepslate

@@ -1,0 +1,447 @@
+{
+  "mod_elements": [
+    {
+      "name": "BoyboyiumIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_ingot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/boyboy/item/BoyboyiumIngotItem.java",
+          "src/main/resources/assets/boyboy/models/item/boyboyium_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_ore",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/boyboy/block/BoyboyiumOreBlock.java",
+          "src/main/resources/data/boyboy/loot_table/blocks/boyboyium_ore.json",
+          "src/main/resources/assets/boyboy/models/item/boyboyium_ore.json",
+          "src/main/resources/data/boyboy/worldgen/configured_feature/boyboyium_ore.json",
+          "src/main/resources/assets/boyboy/models/block/boyboyium_ore.json",
+          "src/main/resources/data/boyboy/worldgen/placed_feature/boyboyium_ore.json",
+          "src/main/resources/assets/boyboy/blockstates/boyboyium_ore.json",
+          "src/main/resources/data/boyboy/neoforge/biome_modifier/boyboyium_ore_biome_modifier.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/boyboy/models/block/boyboyium_block.json",
+          "src/main/resources/data/boyboy/loot_table/blocks/boyboyium_block.json",
+          "src/main/resources/assets/boyboy/blockstates/boyboyium_block.json",
+          "src/main/java/net/mcreator/boyboy/block/BoyboyiumBlockBlock.java",
+          "src/main/resources/assets/boyboy/models/item/boyboyium_block.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumOreBlockRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_ore_block_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/advancement/recipes/boyboyium_ore_block_recipe.json",
+          "src/main/resources/data/boyboy/recipe/boyboyium_ore_block_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumBlockOreRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_block_ore_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/advancement/recipes/boyboyium_block_ore_recipe.json",
+          "src/main/resources/data/boyboy/recipe/boyboyium_block_ore_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumOreSmelting",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_ore_smelting",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/advancement/recipes/boyboyium_ore_smelting.json",
+          "src/main/resources/data/boyboy/recipe/boyboyium_ore_smelting.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/boyboy/models/item/boyboyium_pickaxe.json",
+          "src/main/java/net/mcreator/boyboy/item/BoyboyiumPickaxeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/boyboy/models/item/boyboyium_axe.json",
+          "src/main/java/net/mcreator/boyboy/item/BoyboyiumAxeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/boyboy/models/item/boyboyium_sword.json",
+          "src/main/java/net/mcreator/boyboy/item/BoyboyiumSwordItem.java"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_shovel",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/boyboy/models/item/boyboyium_shovel.json",
+          "src/main/java/net/mcreator/boyboy/item/BoyboyiumShovelItem.java"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/boyboy/models/item/boyboyium_hoe.json",
+          "src/main/java/net/mcreator/boyboy/item/BoyboyiumHoeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_armor",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/boyboy/item/BoyboyiumArmorItem.java",
+          "src/main/resources/assets/boyboy/models/item/boyboyium_armor_leggings.json",
+          "src/main/resources/assets/boyboy/models/item/boyboyium_armor_chestplate.json",
+          "src/main/resources/assets/boyboy/models/item/boyboyium_armor_helmet.json",
+          "src/main/resources/assets/boyboy/models/item/boyboyium_armor_boots.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumSmithingTemplate",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_smithing_template",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/boyboy/item/BoyboyiumSmithingTemplateItem.java",
+          "src/main/resources/assets/boyboy/models/item/boyboyium_smithing_template.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumSwordSmithing",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_sword_smithing",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/recipe/boyboyium_sword_smithing.json"
+        ]
+      }
+    },
+    {
+      "name": "Boyboy",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboy",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "BoyboyiumPickTemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_pick_temp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/recipe/boyboyium_pick_temp.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyHeadTemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboy_head_temp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/recipe/boyboy_head_temp.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyHoeTemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboy_hoe_temp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/recipe/boyboy_hoe_temp.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyShovelTemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboy_shovel_temp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/recipe/boyboy_shovel_temp.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyChestTemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboy_chest_temp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/recipe/boyboy_chest_temp.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyLegTemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboy_leg_temp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/recipe/boyboy_leg_temp.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyBootTemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboy_boot_temp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/recipe/boyboy_boot_temp.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyAxeTemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboy_axe_temp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/recipe/boyboy_axe_temp.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyiumOreAdditionalHarvestCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboyium_ore_additional_harvest_condition",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/boyboy/procedures/BoyboyiumOreAdditionalHarvestConditionProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Locateboyboy",
+      "type": "command",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "locateboyboy",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/boyboy/command/LocateboyboyCommand.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "sx",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "sy",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "sz",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    },
+    {
+      "name": "found",
+      "type": "number",
+      "scope": "map",
+      "value": "0"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:BoyboyiumBlock",
+      "~CUSTOM:BoyboyiumOre"
+    ],
+    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~CUSTOM:BoyboyiumBlock",
+      "~CUSTOM:BoyboyiumOre"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:BoyboyiumPickaxe"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~CUSTOM:BoyboyiumAxe"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:BoyboyiumSword"
+    ],
+    "ITEMS:minecraft:shovels": [
+      "~CUSTOM:BoyboyiumShovel"
+    ],
+    "ITEMS:minecraft:hoes": [
+      "~CUSTOM:BoyboyiumHoe"
+    ],
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:BoyboyiumArmor.helmet"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~CUSTOM:BoyboyiumArmor.body"
+    ],
+    "ITEMS:minecraft:leg_armor": [
+      "~CUSTOM:BoyboyiumArmor.legs"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~CUSTOM:BoyboyiumArmor.boots"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.boyboy.boyboyium_ingot": "Boyboyium",
+      "block.boyboy.boyboyium_ore": "Boyboyium Ore",
+      "block.boyboy.boyboyium_block": "Block of Boyboyium",
+      "item.boyboy.boyboyium_pickaxe": "Boyboyium Pickaxe",
+      "item.boyboy.boyboyium_axe": "Boyboyium Axe",
+      "item.boyboy.boyboyium_sword": "Boyboyium Sword",
+      "item.boyboy.boyboyium_shovel": "Boyboyium Shovel",
+      "item.boyboy.boyboyium_hoe": "Boyboyium Hoe",
+      "item.boyboy.boyboyium_armor_chestplate": "Boyboyium Chestplate",
+      "item.boyboy.boyboyium_armor_leggings": "Boyboyium Leggings",
+      "item.boyboy.boyboyium_armor_boots": "Boyboyium Boots",
+      "item.boyboy.boyboyium_armor_helmet": "Boyboyium Helmet",
+      "item.boyboy.boyboyium_smithing_template": "Boyboyium Smithing Template",
+      "item_group.boyboy.boyboy": "Boyboy"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/boyboy/init/BoyboyModBlocks.java",
+      "src/main/java/net/mcreator/boyboy/init/BoyboyModItems.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/boyboy/init/BoyboyModTabs.java",
+      "src/main/java/net/mcreator/boyboy/BoyboyMod.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "boyboy",
+    "modName": "Boyboyium ",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "modElementsPackage": "net.mcreator.boyboy"
+  },
+  "mcreatorVersion": 202600114619
+}

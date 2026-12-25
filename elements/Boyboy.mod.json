@@ -1,0 +1,11 @@
+{
+  "_fv": 85,
+  "_type": "tab",
+  "definition": {
+    "name": "Boyboy",
+    "icon": {
+      "value": "CUSTOM:BoyboyiumOre"
+    },
+    "showSearch": false
+  }
+}
