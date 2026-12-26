@@ -317,6 +317,70 @@
           "src/main/java/net/mcreator/boyboy/procedures/BoyboyiumOreAdditionalHarvestConditionProcedure.java"
         ]
       }
+    },
+    {
+      "name": "Alter",
+      "type": "structure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alter",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/worldgen/structure/alter.json",
+          "src/main/resources/data/boyboy/worldgen/template_pool/alter.json",
+          "src/main/resources/data/boyboy/worldgen/structure_set/alter.json"
+        ]
+      }
+    },
+    {
+      "name": "SmithingTemp",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "smithing_temp",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/recipe/smithing_temp.json",
+          "src/main/resources/data/boyboy/advancement/recipes/smithing_temp.json"
+        ]
+      }
+    },
+    {
+      "name": "RawBoyboyium",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_boyboyium",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/boyboy/item/RawBoyboyiumItem.java",
+          "src/main/resources/assets/boyboy/models/item/raw_boyboyium.json"
+        ]
+      }
+    },
+    {
+      "name": "BoyboyAdvance",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "boyboy_advance",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/advancement/boyboy_advance.json"
+        ]
+      }
+    },
+    {
+      "name": "TempLootTable",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "temp_loot_table",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/boyboy/loot_table/chests/boyboyium_ore.json"
+        ]
+      }
     }
   ],
   "variable_elements": [
@@ -399,7 +463,10 @@
       "item.boyboy.boyboyium_armor_boots": "Boyboyium Boots",
       "item.boyboy.boyboyium_armor_helmet": "Boyboyium Helmet",
       "item.boyboy.boyboyium_smithing_template": "Boyboyium Smithing Template",
-      "item_group.boyboy.boyboy": "Boyboy"
+      "item_group.boyboy.boyboy": "Boyboy",
+      "item.boyboy.raw_boyboyium": "Boyboy Fragment",
+      "advancements.boyboy_advance.title": "Boyboy",
+      "advancements.boyboy_advance.descr": "Boyboy!!!!!!!!!!!!!!!"
     }
   },
   "metadata": {

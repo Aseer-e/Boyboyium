@@ -30,6 +30,7 @@ public class BoyboyModItems {
 	public static final DeferredItem<Item> BOYBOYIUM_ARMOR_LEGGINGS;
 	public static final DeferredItem<Item> BOYBOYIUM_ARMOR_BOOTS;
 	public static final DeferredItem<Item> BOYBOYIUM_SMITHING_TEMPLATE;
+	public static final DeferredItem<Item> RAW_BOYBOYIUM;
 	static {
 		BOYBOYIUM_INGOT = REGISTRY.register("boyboyium_ingot", BoyboyiumIngotItem::new);
 		BOYBOYIUM_ORE = block(BoyboyModBlocks.BOYBOYIUM_ORE, new Item.Properties().rarity(Rarity.RARE).fireResistant());
@@ -44,6 +45,7 @@ public class BoyboyModItems {
 		BOYBOYIUM_ARMOR_LEGGINGS = REGISTRY.register("boyboyium_armor_leggings", BoyboyiumArmorItem.Leggings::new);
 		BOYBOYIUM_ARMOR_BOOTS = REGISTRY.register("boyboyium_armor_boots", BoyboyiumArmorItem.Boots::new);
 		BOYBOYIUM_SMITHING_TEMPLATE = REGISTRY.register("boyboyium_smithing_template", BoyboyiumSmithingTemplateItem::new);
+		RAW_BOYBOYIUM = REGISTRY.register("raw_boyboyium", RawBoyboyiumItem::new);
 	}
 
 	// Start of user code block custom items

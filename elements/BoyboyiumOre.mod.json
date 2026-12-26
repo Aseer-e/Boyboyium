@@ -57,7 +57,7 @@
     ],
     "destroyTool": "pickaxe",
     "customDrop": {
-      "value": "CUSTOM:BoyboyiumIngot"
+      "value": "CUSTOM:RawBoyboyium"
     },
     "dropAmount": 1,
     "xpAmountMin": 0,

@@ -1,0 +1,16 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-26 17:56:22 +0200"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:badlands": "2026-12-26 17:56:48 +0200",
+      "minecraft:beach": "2026-12-26 17:56:23 +0200"
+    },
+    "done": false
+  },
+  "DataVersion": 3955
+}

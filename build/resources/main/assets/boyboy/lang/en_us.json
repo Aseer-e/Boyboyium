@@ -12,5 +12,8 @@
   "item.boyboy.boyboyium_armor_boots": "Boyboyium Boots",
   "item.boyboy.boyboyium_armor_helmet": "Boyboyium Helmet",
   "item.boyboy.boyboyium_smithing_template": "Boyboyium Smithing Template",
-  "item_group.boyboy.boyboy": "Boyboy"
+  "item_group.boyboy.boyboy": "Boyboy",
+  "item.boyboy.raw_boyboyium": "Boyboy Fragment",
+  "advancements.boyboy_advance.title": "Boyboy",
+  "advancements.boyboy_advance.descr": "Boyboy!!!!!!!!!!!!!!!"
 }

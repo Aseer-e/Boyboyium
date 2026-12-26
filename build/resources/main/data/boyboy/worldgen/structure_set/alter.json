@@ -1,0 +1,14 @@
+{
+  "structures": [
+    {
+      "structure": "boyboy:alter",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 5,
+    "separation": 2,
+    "salt": 2135963395
+  }
+}

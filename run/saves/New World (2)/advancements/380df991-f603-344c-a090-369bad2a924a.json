@@ -1,14 +1,13 @@
 {
   "minecraft:recipes/decorations/crafting_table": {
     "criteria": {
-      "unlock_right_away": "2026-12-25 22:56:13 +0200"
+      "unlock_right_away": "2026-12-26 15:11:52 +0200"
     },
     "done": true
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "minecraft:snowy_plains": "2026-12-25 22:56:13 +0200",
-      "minecraft:dripstone_caves": "2026-12-25 22:56:48 +0200"
+      "minecraft:forest": "2026-12-26 15:11:53 +0200"
     },
     "done": false
   },

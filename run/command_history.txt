@@ -5,3 +5,23 @@
 /fill ~-15 ~-15 ~-15 ~15 ~15 ~15 air replace minecraft:deepslate
 /fill ~-15 ~-15 ~-15 ~15 ~15 ~15 air replace minecraft:stone
 /fill ~-15 ~-15 ~-15 ~15 ~15 ~15 air replace minecraft:deepslate
+/give @s minecraft:structure_block
+/locate structure minecraft:boyboyalter
+/locate structure boyboy:boyboyalter
+/give @s minecraft:structure_block
+/locate biome minecraft:desert
+/tp @s 37 111 2537
+/locate structure boyboy:boyboy_alter
+/place structure boyboy:boyboy_alter
+/place structure minecraft:boyboyalter
+/give @s minecraft:structure_block
+/locate structure boyboy:alter
+/tp 16 ~ 1792
+/give @s boyboy:raw_boyboyium
+/give @s minecraft:command_block
+/locate structure boyboy:alter
+/tp 272 64 -960
+/locate structure boyboy:alter
+/tp Dev 832 100 -480
+/give @s minecraft:structure_block
+/locate structure boyboy:alter

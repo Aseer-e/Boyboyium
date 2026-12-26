@@ -2,7 +2,7 @@
   "_fv": 85,
   "_type": "recipe",
   "definition": {
-    "recipeType": "Smelting",
+    "recipeType": "Crafting",
     "recipeRetstackSize": 1,
     "group": "",
     "unlockingItems": [
@@ -11,14 +11,40 @@
       }
     ],
     "cookingBookCategory": "MISC",
-    "xpReward": 2.0999999999999996,
+    "xpReward": 0.0,
     "cookingTime": 200,
     "craftingBookCategory": "MISC",
     "recipeShapeless": false,
-    "smeltingInputStack": {
-      "value": "CUSTOM:BoyboyiumOre"
-    },
-    "smeltingReturnStack": {
+    "recipeSlots": [
+      {
+        "value": "CUSTOM:RawBoyboyium"
+      },
+      {
+        "value": "CUSTOM:RawBoyboyium"
+      },
+      {
+        "value": "CUSTOM:RawBoyboyium"
+      },
+      {
+        "value": "CUSTOM:RawBoyboyium"
+      },
+      {
+        "value": ""
+      },
+      {
+        "value": "Items.DIAMOND"
+      },
+      {
+        "value": "Items.DIAMOND"
+      },
+      {
+        "value": "Items.DIAMOND"
+      },
+      {
+        "value": "Items.DIAMOND"
+      }
+    ],
+    "recipeReturnStack": {
       "value": "CUSTOM:BoyboyiumIngot"
     },
     "name": "boyboyium_ore_smelting",
