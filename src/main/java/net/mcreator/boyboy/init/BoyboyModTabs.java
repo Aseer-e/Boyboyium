@@ -30,5 +30,6 @@ public class BoyboyModTabs {
 				tabData.accept(BoyboyModItems.BOYBOYIUM_ARMOR_LEGGINGS.get());
 				tabData.accept(BoyboyModItems.BOYBOYIUM_ARMOR_BOOTS.get());
 				tabData.accept(BoyboyModItems.BOYBOYIUM_SMITHING_TEMPLATE.get());
+				tabData.accept(BoyboyModItems.RAW_BOYBOYIUM.get());
 			}).build());
 }
